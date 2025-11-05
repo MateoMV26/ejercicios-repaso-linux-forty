@@ -1,0 +1,6 @@
+git rm --cached LICENSE.txt
+git rm --cached README.txt
+git rm --cached passwords.txt
+git ls-files --others -i --exclude-standard
+git status
+git commit -m "confirmación ignorar README y LICENSE"
